@@ -240,3 +240,60 @@ ModelManifest.xml
 
 # FAKE - F# Make
 .fake/
+
+
+
+# Visual Studio temporary files
+.vs/
+
+# Build output
+bin/
+obj/
+
+# NuGet downloaded packages
+packages/
+
+# Temporary files
+*.user
+*.suo
+*.cache
+*.log
+
+# Debug files
+Debug/
+Release/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+
+# Visual Studio
+.vs/
+**/bin/
+**/obj/
+
+# NuGet packages
+packages/
+
+# Database connection configuration
+**/App.config
+
+# Private database connection code
+WFA_TFMS/General/ProjectConnection.cs
+
+# Private invoice data
+WFA_TFMS/CrystalReport/Invoice.pdf
+
+# Temporary files
+*.user
+*.suo
+*.cache
+*.log
+
+# SQL Server temporary files
+*.jfm
+
+# Build and generated database files
+**/bin/
+**/obj/
